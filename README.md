@@ -21,4 +21,4 @@ All tools are free, need no sign-up and run entirely in the browser.
 
 [**boat-names-dataset**](https://github.com/msquaremarinesolutions-create/boat-names-dataset) — every boat name in America: 395,728 US Coast Guard-documented vessels, cleaned into an analysis-ready CSV with rankings by decade, boat size and state. Public-domain source data, free to use. [Overview page](https://names.msquaremarine.com/dataset/)
 
-Some findings: SERENITY is the most common boat name in the US fleet, ANDIAMO leads among boats built since 2020, and the bigger the boat, the shorter its name.
+Some findings: SERENITY is the most common boat name in the US fleet, ANDIAMO leads among boats built since 2020, and pun names like KNOT ON CALL and WHY KNOT are taking over new builds.
