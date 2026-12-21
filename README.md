@@ -2,7 +2,7 @@
 
 # M.Square Marine
 
-**Hand-polished, laser-cut 316L stainless steel boat lettering.** We make boat names that are built to stay on the transom — and because names are our trade, we also build free tools and open data about them.
+**Hand-polished, laser-cut AISI 316 stainless steel boat lettering.** We make boat names that are built to stay on the transom — and because names are our trade, we also build free tools and open data about them.
 
 [msquaremarine.com](https://www.msquaremarine.com) · ahoy@msquaremarine.com · New York
 
